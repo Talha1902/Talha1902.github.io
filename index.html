@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muhammad Talha Riaz — AI engineer</title>
+<meta name="claude:search" content="A bilingual (English and Italian) personal resume website for an AI master's student and software engineer. Visitors read about his thesis on medical CT segmentation, education, internship, projects and skills, and can switch language and dark or light theme. It has a robotic, sci-fi look with an animated 3D neural-network core, a boot-up screen and scroll animations, like a futuristic developer portfolio.">
+<meta name="description" content="Muhammad Talha Riaz — MSc Artificial Intelligence student at the University of Verona and software engineer: deep learning, computer vision and medical imaging.">
+<meta property="og:title" content="Muhammad Talha Riaz — AI engineer">
+<meta property="og:description" content="MSc AI (University of Verona) · deep learning, computer vision, medical imaging · software engineer.">
+<meta property="og:type" content="profile">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='5' y='9' width='22' height='18' rx='5' fill='%23071218' stroke='%233ee6ff' stroke-width='2'/%3E%3Ccircle cx='12' cy='18' r='2.6' fill='%233ee6ff'/%3E%3Ccircle cx='20' cy='18' r='2.6' fill='%23ff8a4c'/%3E%3Cpath d='M16 9V4' stroke='%233ee6ff' stroke-width='2'/%3E%3Ccircle cx='16' cy='3.5' r='2' fill='%23ff8a4c'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script>(function(){var r=document.documentElement;r.classList.add('js');try{var t=localStorage.getItem('mtr-theme');if(t==='dark'||t==='light')r.dataset.theme=t;var l=localStorage.getItem('mtr-lang');r.lang=(l==='it'||l==='en')?l:((navigator.language||'').slice(0,2)==='it'?'it':'en');}catch(e){}try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!sessionStorage.getItem('mtr-boot'))r.classList.add('boot')}catch(e){}})()</script>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#eef4f7,#050e13);--bg2:light-dark(#e2ecf1,#091820);--card:light-dark(#ffffff,#0c1d25);--ink:light-dark(#0a1a22,#e6f3f8);--mute:light-dark(#435d6a,#93afbc);--line:light-dark(#c3d5dd,#183340);--acc:light-dark(#006a8e,#3ee6ff);--acc2:light-dark(#b23f08,#ff8a4c);--glow:light-dark(rgba(0,106,142,.14),rgba(62,230,255,.22));--hd:'Chakra Petch',system-ui,sans-serif;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:56px 56px;background-attachment:fixed;background-position:-1px -1px}
+body::before{content:"";position:fixed;inset:0;background:radial-gradient(ellipse at 70% 10%,transparent 0,var(--bg) 70%);opacity:.92;pointer-events:none;z-index:-1}
+h1,h2,h3{font-family:var(--hd);line-height:1.05;margin:0;letter-spacing:-.01em}
+a{color:var(--acc)}
+:focus-visible{outline:2px solid var(--acc2);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.tag{font:600 13px/1 var(--mono);color:var(--acc);display:block;margin-bottom:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
+.chips li{font-size:13px;padding:6px 11px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink)}
+section{padding:clamp(64px,10vw,120px) 0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.paused *,.paused *::before,.paused *::after{animation-play-state:paused!important}
+</style>
+</head>
+<body>
+
+<style>
+.boot{display:none}
+.boot-on .boot,html.boot .boot{display:grid;position:fixed;inset:0;z-index:100;background:#050e13;color:#3ee6ff;place-items:center;font:14px/1.9 var(--mono);animation:bootOut .45s ease 2.15s forwards;cursor:pointer}
+.boot .box{width:min(440px,88vw)}
+.boot p{margin:0;opacity:0;animation:ln .01s linear forwards;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.boot p:nth-child(1){animation-delay:.1s}.boot p:nth-child(2){animation-delay:.45s}.boot p:nth-child(3){animation-delay:.8s}.boot p:nth-child(4){animation-delay:1.15s}.boot p:nth-child(5){animation-delay:1.5s;color:#ff8a4c}
+.boot .bar{height:3px;background:#183340;margin-top:18px;overflow:hidden;border-radius:2px}
+.boot .bar i{display:block;height:100%;background:linear-gradient(90deg,#3ee6ff,#ff8a4c);transform-origin:left;animation:fill 1.9s ease-out forwards}
+.boot b{font-weight:400;color:#e6f3f8}
+html[lang=it] .boot .en,html:not([lang=it]) .boot .it{display:none}
+@keyframes ln{to{opacity:1}}@keyframes fill{from{transform:scaleX(0)}}
+@keyframes bootOut{to{opacity:0;visibility:hidden}}
+</style>
+<div class="boot" aria-hidden="true">
+  <div class="box">
+    <div class="en"><p>&gt; MTR-OS v2.7 <b>boot sequence</b></p><p>&gt; loading neural modules … <b>ok</b></p><p>&gt; calibrating vision sensors … <b>ok</b></p><p>&gt; language packs EN / IT … <b>ok</b></p><p>&gt; system online. welcome.</p></div>
+    <div class="it"><p>&gt; MTR-OS v2.7 <b>avvio di sistema</b></p><p>&gt; caricamento moduli neurali … <b>ok</b></p><p>&gt; calibrazione sensori visivi … <b>ok</b></p><p>&gt; pacchetti lingua EN / IT … <b>ok</b></p><p>&gt; sistema online. benvenuto.</p></div>
+    <div class="bar"><i></i></div>
+  </div>
+</div>
+
+<style>
+.top{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:16px;height:64px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font:700 19px var(--hd)}
+.logo b{color:var(--acc);font-weight:700}
+.logo svg{width:30px;height:30px}
+.links{display:flex;gap:4px;margin-left:auto}
+.links a{color:var(--mute);text-decoration:none;font:500 15px var(--hd);padding:10px 12px;border-radius:8px;white-space:nowrap;transition:color .2s,background .2s}
+.links a:hover,.links a.on{color:var(--ink);background:var(--glow)}
+.ctl{display:flex;gap:8px;align-items:center;margin-left:8px}
+.lang{display:flex;border:1px solid var(--line);border-radius:10px;padding:3px;background:var(--card)}
+.lang button,.ico{font:600 14px var(--hd);border:0;background:none;color:var(--mute);min-width:44px;height:38px;border-radius:7px;cursor:pointer;transition:background .2s,color .2s}
+.lang button[aria-pressed=true]{background:var(--acc);color:var(--bg)}
+.ico{border:1px solid var(--line);background:var(--card);display:grid;place-items:center;height:44px;border-radius:10px;color:var(--ink)}
+.ico svg{width:20px;height:20px}
+.ico .sun,[data-mode=light] .moon{display:none}[data-mode=light] .sun{display:block}
+.menu{display:none}
+.menu i{display:block;width:20px;height:2px;background:currentColor;border-radius:2px;transition:transform .25s,opacity .25s;position:relative}
+.menu i::before,.menu i::after{content:"";position:absolute;left:0;width:20px;height:2px;background:currentColor;border-radius:2px;transition:transform .25s}
+.menu i::before{top:-6px}.menu i::after{top:6px}
+.top.open .menu i{background:transparent}.top.open .menu i::before{transform:translateY(6px) rotate(45deg)}.top.open .menu i::after{transform:translateY(-6px) rotate(-45deg)}
+@media(max-width:860px){
+ .top .wrap{height:60px;gap:10px}
+ .logo{font-size:18px}
+ .ctl{margin-left:auto;gap:6px}
+ .lang button{min-width:40px;height:36px}
+ .menu{display:grid}
+ .links{position:absolute;top:100%;left:0;right:0;margin:0;flex-direction:column;gap:2px;padding:10px 16px 18px;background:var(--bg);border-bottom:1px solid var(--line);box-shadow:0 20px 40px rgba(0,0,0,.25);transform:translateY(-8px);opacity:0;visibility:hidden;transition:opacity .2s,transform .2s,visibility .2s}
+ .top.open .links{opacity:1;transform:none;visibility:visible}
+ .links a{font-size:18px;padding:13px 14px;border-radius:12px;display:flex;justify-content:space-between}
+ .links a::after{content:"→";color:var(--acc)}
+}
+@media(max-width:360px){.logo span{display:none}}
+</style>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Muhammad Talha Riaz — home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="9" width="24" height="19" rx="6" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="11.5" cy="18.5" r="2.6" fill="var(--acc)"/><circle cx="20.5" cy="18.5" r="2.6" fill="var(--acc2)"/><path d="M16 9V4.5" stroke="currentColor" stroke-width="2"/><circle cx="16" cy="3.6" r="2" fill="var(--acc2)"/><path d="M4 16H1.5M30.5 16H28" stroke="currentColor" stroke-width="2"/></svg>
+      <span>MTR<b>.ai</b></span>
+    </a>
+    <nav class="links" id="nav" aria-label="Sections">
+      <a href="#about" data-i18n="nav.about">About</a>
+      <a href="#thesis" data-i18n="nav.thesis">Thesis</a>
+      <a href="#journey" data-i18n="nav.journey">Journey</a>
+      <a href="#projects" data-i18n="nav.projects">Projects</a>
+      <a href="#skills" data-i18n="nav.skills">Skills</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+    </nav>
+    <div class="ctl">
+      <div class="lang" role="group" aria-label="Language" data-i18n-label="lang">
+        <button type="button" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" data-lang="it" aria-pressed="false">IT</button>
+      </div>
+      <button type="button" id="theme" class="ico" aria-label="Switch dark or light theme" title="Switch dark or light theme" data-i18n-label="theme" data-mode="dark">
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></svg>
+      </button>
+      <button type="button" id="menu" class="ico menu" aria-label="Open menu" title="Menu" aria-expanded="false" aria-controls="nav" data-i18n-label="menu"><i aria-hidden="true"></i></button>
+    </div>
+  </div>
+</header>
+
+<main>
+<style>
+.hero{padding:clamp(28px,5vw,56px) 0 clamp(48px,7vw,80px);min-height:calc(100svh - 64px);display:flex;align-items:center}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;width:100%}
+.status{display:inline-flex;align-items:center;gap:10px;font:500 14px var(--hd);color:var(--mute);border:1px solid var(--line);background:var(--card);padding:7px 14px;border-radius:999px;margin:0 0 22px}
+.status i{width:9px;height:9px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 0 rgba(34,197,94,.6);animation:ping 2.2s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 9px rgba(34,197,94,0)}100%{box-shadow:0 0 0 0 rgba(34,197,94,0)}}
+.hero h1{font-size:clamp(44px,6.4vw,84px);line-height:.98}
+.hero h1 span{display:block}
+.hero h1 .hl{color:var(--acc);text-shadow:0 0 28px var(--glow)}
+.role{font:600 clamp(18px,2.2vw,24px) var(--hd);margin:18px 0 0;color:var(--ink);min-height:1.5em}
+.role .pr{color:var(--acc2)}
+.caret{display:inline-block;width:.55em;height:1.05em;background:var(--acc);vertical-align:-.15em;margin-left:3px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.lead{font-size:clamp(16px,1.5vw,18px);color:var(--mute);max-width:56ch;margin:18px 0 28px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn svg{width:19px;height:19px;flex:none}
+.btn.cv{border-color:var(--acc2);color:var(--ink)}
+.btn.cv:hover{border-color:var(--acc2);box-shadow:0 8px 28px color-mix(in srgb,var(--acc2) 30%,transparent)}
+.cvl{font:700 12px var(--hd);background:var(--acc2);color:var(--bg);border-radius:6px;padding:3px 6px}
+@media(max-width:600px){.cta .btn.cv{flex-basis:100%}}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:12px;font:600 16px var(--hd);text-decoration:none;color:var(--ink);border:1px solid var(--line);background:var(--card);transition:transform .2s,box-shadow .2s,border-color .2s;cursor:pointer}
+.btn:hover{transform:translateY(-2px);border-color:var(--acc);box-shadow:0 8px 28px var(--glow)}
+.btn.pri{background:var(--acc);color:var(--bg);border-color:var(--acc)}
+.meta{display:flex;flex-wrap:wrap;gap:8px 20px;list-style:none;padding:0;margin:28px 0 0;color:var(--mute);font-size:15px}
+.meta li::before{content:"◆";color:var(--acc2);font-size:10px;margin-right:8px;vertical-align:2px}
+.vis{position:relative;aspect-ratio:1/1;max-height:min(640px,78svh);width:100%;margin:auto}
+.core{position:absolute;inset:0}
+.core canvas{width:100%!important;height:100%!important;display:block}
+.fb{position:absolute;inset:12%;display:grid;place-items:center}
+.fb i{position:absolute;border-radius:50%;border:1.5px solid var(--acc);inset:0;opacity:.5;animation:spin 14s linear infinite}
+.fb i:nth-child(2){inset:18%;border-color:var(--acc2);border-style:dashed;animation-duration:9s;animation-direction:reverse}
+.fb i:nth-child(3){inset:36%;background:radial-gradient(circle,var(--glow),transparent 70%);border-width:2px;opacity:.9}
+.core.gl .fb{display:none}
+@keyframes spin{to{transform:rotate(360deg)}}
+.hud{position:absolute;inset:0;pointer-events:none}
+.hud b{position:absolute;width:26px;height:26px;border:2px solid var(--acc);opacity:.8}
+.hud b:nth-child(1){top:0;left:0;border-right:0;border-bottom:0}.hud b:nth-child(2){top:0;right:0;border-left:0;border-bottom:0}.hud b:nth-child(3){bottom:0;left:0;border-right:0;border-top:0}.hud b:nth-child(4){bottom:0;right:0;border-left:0;border-top:0}
+.read{position:absolute;font:600 12px/1.5 var(--mono);color:var(--mute);letter-spacing:.04em}
+.read em{font-style:normal;color:var(--acc)}
+.read.r1{top:14px;left:38px}.read.r2{bottom:14px;right:38px;text-align:right}
+.pause{position:absolute;bottom:6px;left:34px;font:500 13px var(--hd);color:var(--mute);background:var(--card);border:1px solid var(--line);border-radius:8px;min-height:36px;padding:0 12px;cursor:pointer;pointer-events:auto}
+.pause:hover{color:var(--ink);border-color:var(--acc)}
+@media (prefers-reduced-motion:reduce){.pause{display:none}}
+@media(max-width:900px){.hero{min-height:0;padding-top:12px}.hero .wrap{grid-template-columns:1fr;gap:8px}.vis{order:-1;width:min(84vw,400px);max-height:none}.read.r2{display:none}.read.r1{left:30px;top:10px;font-size:11px}.pause{left:auto;right:28px;bottom:4px;font-size:12px;min-height:34px}}
+@media(max-width:600px){.status{font-size:13px;padding:6px 12px;margin-bottom:16px}.hero h1{font-size:clamp(40px,12.5vw,56px)}.role{margin-top:12px}.lead{margin:14px 0 22px}.cta .btn{flex:1;justify-content:center}.meta{margin-top:22px;font-size:14px;flex-direction:column}}
+</style>
+<section class="hero" id="top" aria-label="Introduction">
+  <div class="wrap">
+    <div class="hero-txt">
+      <p class="status"><i aria-hidden="true"></i><span data-i18n="hero.status">System online · open to AI &amp; research opportunities</span></p>
+      <h1 id="name" aria-label="Muhammad Talha Riaz"><span aria-hidden="true">Muhammad</span><span aria-hidden="true" class="hl">Talha Riaz</span></h1>
+      <p class="role"><span class="pr" aria-hidden="true">&gt;_</span> <span id="role" aria-hidden="true">AI engineer</span><span class="caret" aria-hidden="true"></span><span class="sr" data-i18n="hero.rolesSr">AI engineer, computer vision, medical imaging, deep learning, software engineer</span></p>
+      <p class="lead" data-i18n="hero.lead">I build deep learning systems that see — from pancreatic CT scans to real-time hand gestures — and the software that puts them in the hands of experts.</p>
+      <div class="cta">
+        <a class="btn pri" href="#projects" data-i18n="hero.cta1">View projects</a>
+        <a class="btn" href="#contact" data-i18n="hero.cta2">Get in touch</a>
+        <a class="btn cv" href="CV_Talha_Riaz_EN.pdf" download="CV_Muhammad_Talha_Riaz_EN.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg><span data-i18n="cv.btn">Download CV</span><span class="cvl">EN</span></a>
+      </div>
+      <ul class="meta">
+        <li data-i18n="hero.m1">MSc Artificial Intelligence · University of Verona</li>
+        <li data-i18n="hero.m2">Verona, Italy</li>
+      </ul>
+    </div>
+    <div class="vis">
+      <div id="core" class="core" role="img" aria-label="Animated 3D AI core: a glowing neural-network sphere with a scanner ring and orbiting satellites" data-i18n-label="core">
+        <div class="fb" aria-hidden="true"><i></i><i></i><i></i></div>
+      </div>
+      <div class="hud" aria-hidden="true"><b></b><b></b><b></b><b></b>
+        <span class="read r1">NEURAL CORE <em>ONLINE</em><br>MODELS <em>3</em> · DICE <em>0.89</em></span>
+        <span class="read r2">LAT 45.44 N · LON 10.99 E<br>VERONA <em>IT</em></span>
+      </div>
+      <button type="button" id="pause" class="pause" data-i18n="pause.off">Pause motion</button>
+    </div>
+  </div>
+</section>
+
+<style>
+.about .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:start}
+.about h2,.sec-h{font-size:clamp(32px,4.2vw,50px);margin-bottom:22px}
+.about p{color:var(--mute);margin:0 0 16px;max-width:64ch}
+.about p strong{color:var(--ink);font-weight:600}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 20px;position:relative;overflow:hidden}
+.stat::after{content:"";position:absolute;inset:auto -30% -60% auto;width:140px;height:140px;border-radius:50%;background:radial-gradient(circle,var(--glow),transparent 70%)}
+.stat .n{font:700 clamp(36px,4.4vw,52px)/1 var(--hd);color:var(--acc)}
+.stat .n small{font-size:.55em;color:var(--acc2);margin-left:2px}
+.stat p{margin:10px 0 0;font-size:14px;color:var(--mute);line-height:1.45}
+@media(max-width:860px){.about .wrap{grid-template-columns:1fr}}
+</style>
+<section class="about" id="about">
+  <div class="wrap">
+    <div class="rv">
+      <span class="tag">// profile</span>
+      <h2 data-i18n="about.h">An engineer who builds AI for medicine.</h2>
+      <p data-i18n="about.p1">I am a Master's student in <strong>Artificial Intelligence at the University of Verona</strong> and a software engineer. For my thesis I am building a deep learning pipeline for <strong>pancreatic CT analysis</strong> that combines pre-trained models, a per-case reliability estimate and review by a radiologist.</p>
+      <p data-i18n="about.p2">My skills cover machine learning, deep learning, computer vision and NLP, with hands-on experience in Python, PyTorch, TensorFlow and HPC cluster computing. Before that I worked as a MERN stack developer intern and led technical events and hackathons. My goal: apply AI and software engineering to complex problems, especially in medicine.</p>
+    </div>
+    <div class="stats stg">
+      <div class="stat"><div class="n" data-count="38">38</div><p data-i18n="st.1">patients' CT studies prepared for the thesis pipeline</p></div>
+      <div class="stat"><div class="n" data-count="3">3</div><p data-i18n="st.2">pre-trained segmentation models combined into one system</p></div>
+      <div class="stat"><div class="n" data-count="0.89" data-dec="2">0.89</div><p data-i18n="st.3">tumour Dice score on thin CT slices (≤ 3 mm)</p></div>
+      <div class="stat"><div class="n"><span data-count="70">70</span><small>%</small></div><p data-i18n="st.4">of the thesis complete</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.thesis{background:var(--bg2);border-block:1px solid var(--line)}
+.thesis .intro{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:end;margin-bottom:44px}
+.thesis .intro p{color:var(--mute);margin:0;max-width:62ch}
+.pipe{position:relative;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;list-style:none;padding:0;margin:0;counter-reset:s}
+.pipe::before{content:"";position:absolute;left:4%;right:4%;top:27px;height:2px;background:linear-gradient(90deg,var(--acc),var(--acc2))}
+.pkt{position:absolute;top:22px;left:4%;width:12px;height:12px;border-radius:50%;background:var(--acc2);box-shadow:0 0 14px var(--acc2),0 0 30px var(--acc2);animation:pkt 6s linear infinite}
+@keyframes pkt{from{left:4%}to{left:calc(96% - 12px)}}
+.st{position:relative;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:58px 16px 18px;animation:lit 6s infinite}
+.st::before{counter-increment:s;content:counter(s);position:absolute;top:10px;left:16px;width:36px;height:36px;border-radius:10px;display:grid;place-items:center;font:700 16px var(--hd);background:var(--bg);border:2px solid var(--acc);color:var(--acc)}
+.st h3{font-size:19px;margin-bottom:6px}
+.st p{margin:0;font-size:14px;color:var(--mute);line-height:1.5}
+.st:nth-child(2){animation-delay:0s}.st:nth-child(3){animation-delay:1.2s}.st:nth-child(4){animation-delay:2.4s}.st:nth-child(5){animation-delay:3.6s}.st:nth-child(6){animation-delay:4.8s}
+@keyframes lit{0%,18%{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc),0 10px 30px var(--glow)}24%,100%{border-color:var(--line);box-shadow:none}}
+@media(max-width:960px){.thesis .intro{grid-template-columns:1fr}.pipe{grid-template-columns:1fr;padding-left:26px}.pipe::before{left:8px;right:auto;top:20px;bottom:20px;width:2px;height:auto;background:linear-gradient(180deg,var(--acc),var(--acc2))}.pkt{left:3px;top:20px;animation-name:pktv}.st{padding:16px 16px 16px 66px}.st::before{top:14px}}
+@keyframes pktv{from{top:20px}to{top:calc(100% - 32px)}}
+.find{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(20px,4vw,48px);margin-top:28px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:clamp(20px,3vw,32px);align-items:center}
+.find h3{font-size:clamp(22px,2.4vw,28px);margin-bottom:10px}
+.find p{margin:0;color:var(--mute)}
+.bars{display:grid;gap:16px}
+.bar-row .lbl{display:flex;justify-content:space-between;gap:12px;font:600 15px var(--hd);margin-bottom:7px}
+.bar-row .lbl span:last-child{color:var(--acc)}
+.bar-row.bad .lbl span:last-child{color:var(--acc2)}
+.track{height:14px;border-radius:7px;background:var(--bg2);overflow:hidden;border:1px solid var(--line)}
+.track i{display:block;height:100%;border-radius:7px;background:linear-gradient(90deg,var(--acc),color-mix(in srgb,var(--acc) 60%,#fff))}
+.bad .track i{background:linear-gradient(90deg,var(--acc2),color-mix(in srgb,var(--acc2) 60%,#fff))}
+.tech{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-top:26px}
+.tech .chips{flex:1}
+@media(max-width:860px){.find{grid-template-columns:1fr}}
+</style>
+<section class="thesis" id="thesis">
+  <div class="wrap">
+    <div class="intro rv">
+      <div>
+        <span class="tag">// thesis.in_progress</span>
+        <h2 class="sec-h" data-i18n="th.h">Reading pancreatic CT scans — with a radiologist in the loop.</h2>
+      </div>
+      <p data-i18n="th.p">Automatic pancreas and tumour segmentation on contrast-enhanced CT, as the first step towards <strong>non-invasive grade prediction of pancreatic neuroendocrine tumours (pNET)</strong>. Supervisor: Prof. Bogdan Maris.</p>
+    </div>
+    <ol class="pipe">
+      <li class="pkt" aria-hidden="true"></li>
+      <li class="st"><h3 data-i18n="th.s1t">Data</h3><p data-i18n="th.s1d">DICOM/NIfTI for 38 patients (public TCIA CTpred-Sunitinib-panNET): audit, series selection, conversion.</p></li>
+      <li class="st"><h3 data-i18n="th.s2t">Segment</h3><p data-i18n="th.s2d">Pre-trained MONAI DiNTS, nnU-Net and TotalSegmentator, combined.</p></li>
+      <li class="st"><h3 data-i18n="th.s3t">Refine &amp; score</h3><p data-i18n="th.s3d">Anatomy-guided post-processing and a per-patient confidence level from model agreement.</p></li>
+      <li class="st"><h3 data-i18n="th.s4t">Expert review</h3><p data-i18n="th.s4d">A 3D Slicer tool where the radiologist confirms or corrects masks, plus automatic model-vs-expert comparison.</p></li>
+      <li class="st"><h3 data-i18n="th.s5t">Predict grade</h3><p data-i18n="th.s5d">Towards non-invasive prediction of G1 vs G2/G3, linked to the Ki-67 index.</p></li>
+    </ol>
+    <div class="find rv">
+      <div>
+        <h3 data-i18n="th.fh">Slice thickness matters.</h3>
+        <p data-i18n="th.fp">Robustness study: above 3 mm slice thickness, tumour segmentation degrades sharply. The pipeline also estimates the contrast phase directly from the image.</p>
+      </div>
+      <div class="bars">
+        <div class="bar-row"><div class="lbl"><span data-i18n="th.b1">Slices ≤ 3 mm</span><span>Dice 0.89</span></div><div class="track"><i style="width:89%"></i></div></div>
+        <div class="bar-row bad"><div class="lbl"><span data-i18n="th.b2">Slices &gt; 3 mm</span><span>Dice 0.54</span></div><div class="track"><i style="width:54%"></i></div></div>
+      </div>
+    </div>
+    <div class="tech rv">
+      <ul class="chips"><li>Python</li><li>PyTorch</li><li>MONAI</li><li>nnU-Net</li><li>TotalSegmentator</li><li>NumPy · SciPy · pandas</li><li>nibabel</li><li>3D Slicer</li><li data-i18n="th.hpc">GPU HPC cluster · SLURM</li></ul>
+      <a class="btn" href="https://github.com/Talha1902/pnet-ct-pipeline" target="_blank" rel="noopener"><span data-i18n="pr.code">View code</span> ↗</a>
+    </div>
+  </div>
+</section>
+
+<style>
+.tl{position:relative;list-style:none;margin:40px 0 0;padding:0 0 0 clamp(36px,5vw,60px)}
+.tl::before,.tl-fill{content:"";position:absolute;left:clamp(10px,1.6vw,20px);top:6px;bottom:6px;width:2px;background:var(--line)}
+.tl-fill{background:linear-gradient(180deg,var(--acc),var(--acc2));transform-origin:top;z-index:1}
+.ev{position:relative;padding-bottom:34px}
+.ev::before{content:"";position:absolute;left:calc(-1 * clamp(36px,5vw,60px) + clamp(10px,1.6vw,20px) - 8px);top:22px;width:18px;height:18px;border-radius:50%;background:var(--bg);border:3px solid var(--acc);z-index:2;box-shadow:0 0 0 5px var(--glow)}
+.ev .card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:clamp(20px,3vw,30px)}
+.when{display:flex;flex-wrap:wrap;gap:6px 16px;font:600 14px var(--hd);color:var(--acc2);margin-bottom:8px}
+.when span:last-child{color:var(--mute)}
+.ev h3{font-size:clamp(21px,2.4vw,27px)}
+.ev .org{font:600 16px var(--hd);color:var(--acc);margin:4px 0 12px}
+.ev p{color:var(--mute);margin:0 0 12px;max-width:72ch}
+.ev ul.pts{color:var(--mute);margin:0 0 14px;padding-left:20px}
+.ev ul.pts li{margin-bottom:4px}
+.ev .chips{margin-top:6px}
+.ev .chips li{font-size:12.5px;background:var(--bg2)}
+</style>
+<section id="journey">
+  <div class="wrap">
+    <div class="rv">
+      <span class="tag">// journey.log</span>
+      <h2 class="sec-h" data-i18n="jr.h">From software engineering to AI research.</h2>
+    </div>
+    <ol class="tl">
+      <li class="tl-fill" aria-hidden="true"></li>
+      <li class="ev rv"><div class="card">
+        <div class="when"><span data-i18n="jr.1w">Oct 2023 – present</span><span data-i18n="jr.1p">Verona, Italy</span></div>
+        <h3 data-i18n="jr.1t">Master's degree in Artificial Intelligence</h3>
+        <div class="org" data-i18n="jr.1o">University of Verona · EQF level 7</div>
+        <p data-i18n="jr.1d">Study and experimentation with AI models, analysis of large datasets and implementation in Python with PyTorch and TensorFlow. Thesis (about 70% complete): automatic pancreas and tumour segmentation on CT for non-invasive grade prediction of pNET.</p>
+        <ul class="chips"><li>Machine Learning &amp; Deep Learning</li><li>Computer Vision</li><li>Natural Language Processing</li><li>Reinforcement Learning</li><li>Planning &amp; Automated Reasoning</li><li>HCI – Intelligent Interfaces</li><li>Advanced Programming for AI</li><li>Cybercrime</li></ul>
+      </div></li>
+      <li class="ev rv"><div class="card">
+        <div class="when"><span data-i18n="jr.2w">Feb 2023 – Mar 2023</span><span data-i18n="jr.2p">Lahore, Pakistan</span></div>
+        <h3 data-i18n="jr.2t">Associate Software Engineer (internship)</h3>
+        <div class="org">IIFA Tech Solutions</div>
+        <p data-i18n="jr.2d">MERN stack developer: developed and maintained web applications, built RESTful APIs and created dynamic user interfaces with React.</p>
+        <ul class="chips"><li>React.js</li><li>Node.js</li><li>Express.js</li><li>JavaScript ES6+</li><li>Redux</li><li>MongoDB</li><li>Bootstrap</li><li>Material UI</li><li>Git &amp; GitHub</li><li>Postman</li></ul>
+      </div></li>
+      <li class="ev rv"><div class="card">
+        <div class="when"><span data-i18n="jr.3w">Oct 2018 – Aug 2022</span><span data-i18n="jr.3p">Faisalabad, Pakistan</span></div>
+        <h3 data-i18n="jr.3t">Bachelor's degree in Information Technology</h3>
+        <div class="org" data-i18n="jr.3o">Government College University Faisalabad · final grade 3.39/4.00 · EQF level 6</div>
+        <ul class="pts" data-i18n="jr.3d"><li>Final project: real-time location-tracking Android app with GPS and geofence alerts, designed for the safety of children and women (Java, Firebase).</li><li>Information Secretary of the IT Society: coordinated programming contests and hackathons.</li><li>Organised technical and non-technical events, workshops and seminars.</li></ul>
+        <ul class="chips" data-i18n="jr.3c"><li>Data Structures</li><li>OOP</li><li>Databases</li><li>Web Technologies</li><li>Computer Networks</li><li>Information Security</li><li>Routing &amp; Switching</li><li>Mobile App Development</li></ul>
+      </div></li>
+    </ol>
+  </div>
+</section>
+
+<style>
+.projects{background:var(--bg2);border-block:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:40px}
+.proj{position:relative;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(22px,3vw,32px);overflow:hidden;transition:transform .25s ease,border-color .25s,box-shadow .25s;will-change:transform;display:flex;flex-direction:column}
+.proj:hover{border-color:var(--acc);box-shadow:0 18px 50px var(--glow)}
+.proj::before{content:"";position:absolute;inset:0;background:radial-gradient(360px circle at var(--mx,50%) var(--my,0%),var(--glow),transparent 60%);opacity:0;transition:opacity .3s;pointer-events:none}
+.proj:hover::before{opacity:1}
+.proj::after{content:"";position:absolute;left:0;right:0;height:40%;top:-40%;background:linear-gradient(180deg,transparent,var(--glow) 80%,var(--acc) 100%);opacity:.0;pointer-events:none}
+.proj:hover::after{animation:scan 1.4s ease-out;opacity:.5}
+@keyframes scan{to{top:110%}}
+.proj .ic{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;background:var(--bg2);border:1px solid var(--line);color:var(--acc);margin-bottom:18px}
+.proj .ic svg{width:28px;height:28px}
+.proj .kind{font:600 13px var(--hd);color:var(--acc2);margin-bottom:6px}
+.proj h3{font-size:clamp(21px,2.2vw,25px);margin-bottom:10px}
+.proj p{color:var(--mute);margin:0 0 18px;font-size:15.5px}
+.proj .chips{margin-top:auto}
+.proj .chips li{font-size:12.5px;background:var(--bg2)}
+.proj .go{display:inline-flex;align-items:center;gap:6px;margin-top:18px;font:600 15px var(--hd);text-decoration:none;min-height:44px}
+.proj .go:hover{text-decoration:underline}
+.proj.big{grid-column:1/-1}
+@media(max-width:760px){.grid{grid-template-columns:1fr}}
+</style>
+<section class="projects" id="projects">
+  <div class="wrap">
+    <div class="rv">
+      <span class="tag">// projects</span>
+      <h2 class="sec-h" data-i18n="pr.h">Systems I have built.</h2>
+    </div>
+    <div class="grid stg">
+      <article class="proj big">
+        <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><ellipse cx="12" cy="12" rx="9" ry="7"/><path d="M8 12c1.5-2.5 6.5-2.5 8 0-1.5 2.5-6.5 2.5-8 0z"/><circle cx="12" cy="12" r="1.3" fill="currentColor"/><path d="M3 4h3M3 4v3M21 4h-3M21 4v3M3 20h3M3 20v-3M21 20h-3M21 20v-3"/></svg></div>
+        <div class="kind" data-i18n="pr.1k">Thesis project · in progress</div>
+        <h3 data-i18n="pr.1t">CT pipeline for pancreatic neuroendocrine tumours (pNET)</h3>
+        <p data-i18n="pr.1d">End-to-end pipeline that segments the pancreas and detects tumour candidates on contrast-enhanced CT. It combines three pre-trained models with anatomy-guided post-processing, gives each patient a confidence level based on model agreement, and runs on a GPU HPC cluster with a 3D Slicer review tool for the radiologist.</p>
+        <ul class="chips"><li>PyTorch</li><li>MONAI</li><li>nnU-Net</li><li>TotalSegmentator</li><li>3D Slicer</li><li>SLURM</li></ul>
+        <a class="go" href="https://github.com/Talha1902/pnet-ct-pipeline" target="_blank" rel="noopener"><span data-i18n="pr.code">View code</span> ↗</a>
+      </article>
+      <article class="proj">
+        <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 11V6.5a1.5 1.5 0 0 1 3 0V10M10 9.5V5a1.5 1.5 0 0 1 3 0v5M13 9.5V6a1.5 1.5 0 0 1 3 0v5M16 10.5a1.5 1.5 0 0 1 3 0V15a6 6 0 0 1-6 6h-1a6 6 0 0 1-5-2.7L4.5 15a1.5 1.5 0 0 1 2.4-1.8L7 13.3"/></svg></div>
+        <div class="kind" data-i18n="pr.2k">Deep learning · computer vision</div>
+        <h3 data-i18n="pr.2t">Sign language interpreter with a CNN</h3>
+        <p data-i18n="pr.2d">Real-time hand-gesture recognition: captures webcam frames, extracts the gesture and classifies it with a pre-trained convolutional neural network, showing the recognised sign and its confidence on the video.</p>
+        <ul class="chips"><li>Python</li><li>CNN</li><li data-i18n="pr.rt">Real-time video</li></ul>
+        <a class="go" href="https://github.com/Talha1902/CV_SIGN_LANGAUGE_INTERPRETER" target="_blank" rel="noopener"><span data-i18n="pr.code">View code</span> ↗</a>
+      </article>
+      <article class="proj">
+        <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-4.9A8 8 0 1 1 21 12z"/><path d="M8.5 13.5c1.8 2 5.2 2 7 0"/><circle cx="9" cy="10" r=".9" fill="currentColor"/><circle cx="15" cy="10" r=".9" fill="currentColor"/></svg></div>
+        <div class="kind" data-i18n="pr.3k">Machine learning · NLP</div>
+        <h3 data-i18n="pr.3t">Sentiment analysis with Support Vector Machines</h3>
+        <p data-i18n="pr.3d">A Python script that classifies the opinion in movie reviews as positive or negative, using Support Vector Machines trained on a review dataset.</p>
+        <ul class="chips"><li>Python</li><li>SVM</li><li>NLP</li></ul>
+        <a class="go" href="https://github.com/Talha1902/ML-Project-IMDB" target="_blank" rel="noopener"><span data-i18n="pr.code">View code</span> ↗</a>
+      </article>
+      <article class="proj big">
+        <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/><path d="M3.5 10a8.5 8.5 0 0 1 2-5.5M20.5 10a8.5 8.5 0 0 0-2-5.5" opacity=".6"/></svg></div>
+        <div class="kind" data-i18n="pr.4k">BSc final project · mobile</div>
+        <h3 data-i18n="pr.4t">Real-time safety tracker for Android</h3>
+        <p data-i18n="pr.4d">An Android app for real-time location tracking with GPS integration and a geofence alert system, designed for the safety of children and women. Built in Java with Firebase for data processing and real-time alerts.</p>
+        <ul class="chips"><li>Java</li><li>Android</li><li>Firebase</li><li>GPS</li><li data-i18n="pr.geo">Geofencing</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<style>
+.skg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:40px}
+.mod{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;position:relative}
+.mod h3{font-size:18px;margin-bottom:14px;display:flex;align-items:center;gap:10px}
+.mod h3::before{content:"";width:10px;height:10px;border-radius:3px;background:var(--acc);box-shadow:0 0 10px var(--acc)}
+.mod:nth-child(even) h3::before{background:var(--acc2);box-shadow:0 0 10px var(--acc2)}
+.mod .chips li{background:var(--bg2);font-size:13px}
+.lower{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:16px;margin-top:16px}
+.lng{display:grid;gap:18px}
+.lrow .lbl{display:flex;justify-content:space-between;font:600 16px var(--hd);margin-bottom:8px}
+.lrow .lbl b{color:var(--acc)}
+.cefr{display:grid;grid-template-columns:repeat(6,1fr);gap:5px}
+.cefr i{height:12px;border-radius:3px;background:var(--bg2);border:1px solid var(--line)}
+.cefr i.f{background:var(--acc);border-color:var(--acc)}
+.lrow:nth-child(2) .cefr i.f{background:var(--acc2);border-color:var(--acc2)}
+.lrow:nth-child(2) .lbl b{color:var(--acc2)}
+.cefr-k{display:grid;grid-template-columns:repeat(6,1fr);gap:5px;font:500 12px var(--mono);color:var(--mute);text-align:center;margin-top:4px}
+.note{font-size:13px;color:var(--mute);margin:12px 0 0}
+@media(max-width:960px){.skg{grid-template-columns:repeat(2,minmax(0,1fr))}.lower{grid-template-columns:1fr}}
+@media(max-width:600px){.skg{grid-template-columns:1fr}}
+</style>
+<section id="skills">
+  <div class="wrap">
+    <div class="rv">
+      <span class="tag">// modules.loaded</span>
+      <h2 class="sec-h" data-i18n="sk.h">Skills, installed and running.</h2>
+    </div>
+    <div class="skg stg">
+      <div class="mod"><h3 data-i18n="sk.g1">Machine &amp; deep learning</h3><ul class="chips"><li>Python</li><li>PyTorch</li><li>TensorFlow</li><li>Keras</li><li data-i18n="sk.jax">JAX/Flax (basic)</li><li>CNN</li><li>SVM</li></ul></div>
+      <div class="mod"><h3 data-i18n="sk.g2">Medical imaging</h3><ul class="chips"><li>DICOM</li><li>NIfTI</li><li>MONAI</li><li>nnU-Net</li><li>TotalSegmentator</li><li>3D Slicer</li><li>nibabel</li></ul></div>
+      <div class="mod"><h3 data-i18n="sk.g3">Computer vision &amp; NLP</h3><ul class="chips" data-i18n="sk.g3l"><li>Segmentation</li><li>Image classification</li><li>Gesture recognition</li><li>Sentiment analysis</li></ul></div>
+      <div class="mod"><h3 data-i18n="sk.g4">Data &amp; HPC</h3><ul class="chips"><li>NumPy</li><li>SciPy</li><li>pandas</li><li>Linux</li><li>SLURM</li><li>SSH</li><li>PyROOT</li><li>RDataFrame</li></ul></div>
+      <div class="mod"><h3 data-i18n="sk.g5">Web development</h3><ul class="chips"><li>MongoDB</li><li>Express.js</li><li>React.js</li><li>Node.js</li><li>Redux</li><li>REST APIs</li><li>JavaScript ES6+</li></ul></div>
+      <div class="mod"><h3 data-i18n="sk.g6">Tools</h3><ul class="chips"><li>Git</li><li>GitHub</li><li>Postman</li><li>npm</li><li>MS Office</li></ul></div>
+    </div>
+    <div class="lower stg">
+      <div class="mod"><h3 data-i18n="sk.soft">Soft skills</h3><ul class="chips" data-i18n="sk.softl"><li>Teamwork</li><li>Listening &amp; communication</li><li>Analytical &amp; strategic thinking</li><li>Time management</li><li>Event leadership</li></ul></div>
+      <div class="mod"><h3 data-i18n="sk.lang">Languages</h3>
+        <div class="lng">
+          <div class="lrow"><div class="lbl"><span data-i18n="sk.en">English</span><b>C1</b></div><div class="cefr" aria-hidden="true"><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i></i></div></div>
+          <div class="lrow"><div class="lbl"><span data-i18n="sk.it">Italian</span><b>A2</b></div><div class="cefr" aria-hidden="true"><i class="f"></i><i class="f"></i><i></i><i></i><i></i><i></i></div></div>
+        </div>
+        <div class="cefr-k" aria-hidden="true"><span>A1</span><span>A2</span><span>B1</span><span>B2</span><span>C1</span><span>C2</span></div>
+        <p class="note" data-i18n="sk.cefr">CEFR levels for listening, reading, speaking and writing.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.contact{background:var(--bg2);border-top:1px solid var(--line)}
+.cbox{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
+.cbox p{color:var(--mute);margin:0;max-width:52ch}
+.links2{display:grid;gap:12px}
+.cl{display:flex;align-items:center;gap:16px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;text-decoration:none;color:var(--ink);min-height:64px;transition:border-color .2s,transform .2s,box-shadow .2s}
+a.cl:hover{border-color:var(--acc);transform:translateX(4px);box-shadow:0 10px 30px var(--glow)}
+.cl .i{width:40px;height:40px;flex:none;border-radius:11px;display:grid;place-items:center;background:var(--bg2);color:var(--acc)}
+.cl .i svg{width:22px;height:22px}
+.cl small{display:block;font:600 13px var(--hd);color:var(--mute)}
+.cl span{font:600 16px var(--hd);overflow-wrap:anywhere}
+.cl .copy{margin-left:auto;font:600 13px var(--hd);border:1px solid var(--line);background:var(--bg2);color:var(--ink);border-radius:9px;min-height:40px;min-width:44px;padding:0 12px;cursor:pointer;flex:none}
+.cl .copy:hover{border-color:var(--acc)}
+@media(max-width:860px){.cbox{grid-template-columns:1fr}}
+.totop{position:fixed;right:16px;bottom:16px;z-index:40;width:48px;height:48px;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--acc);display:grid;place-items:center;cursor:pointer;box-shadow:0 10px 30px var(--glow);opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .25s,transform .25s,visibility .25s}
+.totop.show{opacity:1;visibility:visible;transform:none}
+.totop svg{width:22px;height:22px}
+@media(max-width:600px){
+ section{padding:56px 0}
+ .about h2,.sec-h{font-size:clamp(28px,8.4vw,36px);margin-bottom:16px}
+ .tag{margin-bottom:10px}
+ .stats{gap:10px}.stat{padding:16px 14px;border-radius:14px}.stat p{font-size:13px}
+ .thesis .intro{margin-bottom:28px}
+ .find{border-radius:16px}
+ .tech{flex-direction:column;align-items:stretch}.tech .btn{justify-content:center}
+ .tl{padding-left:30px;margin-top:24px}.tl::before,.tl-fill{left:8px}.ev::before{left:-29px;top:20px;width:16px;height:16px}
+ .ev .card,.proj,.mod{border-radius:16px;padding:18px}
+ .ev{padding-bottom:20px}
+ .grid,.skg{gap:12px;margin-top:24px}
+ .proj .ic{width:44px;height:44px;margin-bottom:14px}
+ .cl{padding:12px 14px;gap:12px}.cl span{font-size:15px}.cl .copy{padding:0 10px}
+ .cl > a{min-width:0;flex:1}.cl span{overflow-wrap:normal;word-break:break-all}
+ footer .wrap{flex-direction:column;padding-bottom:56px}
+}
+@media(max-width:400px){.cl .i{width:34px;height:34px}.cl span{font-size:13.5px}.cl{gap:10px;padding:12px}}
+footer{border-top:1px solid var(--line);padding:26px 0;color:var(--mute);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+</style>
+<section class="contact" id="contact">
+  <div class="wrap cbox">
+    <div class="rv">
+      <span class="tag">// contact.init()</span>
+      <h2 class="sec-h" data-i18n="ct.h">Let's talk about AI, research or your next project.</h2>
+      <p data-i18n="ct.p">I am open to AI engineering roles and research opportunities. Email is the fastest way to reach me.</p>
+    </div>
+    <div class="links2 stg">
+      <a class="cl cv" href="CV_Talha_Riaz_EN.pdf" download="CV_Muhammad_Talha_Riaz_EN.pdf"><div class="i" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg></div><div><small data-i18n="cv.small">Resume · PDF</small><span data-i18n="cv.long">Download my CV in English</span></div><span class="cvl" style="margin-left:auto">EN</span></a>
+      <div class="cl"><div class="i" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg></div><a href="mailto:talhariaz.dogar@gmail.com" style="text-decoration:none;color:inherit"><small>Email</small><span>talhariaz.dogar@gmail.com</span></a><button type="button" class="copy" id="copy" data-i18n="ct.copy">Copy</button></div>
+      <a class="cl" href="https://www.linkedin.com/in/m-talha-riaz" target="_blank" rel="noopener"><div class="i" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.2 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4z"/></svg></div><div><small>LinkedIn</small><span>in/m-talha-riaz</span></div></a>
+      <a class="cl" href="https://github.com/Talha1902" target="_blank" rel="noopener"><div class="i" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.4-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 3 .8.1-.6.4-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg></div><div><small>GitHub</small><span>github.com/Talha1902</span></div></a>
+      <div class="cl"><div class="i" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></svg></div><div><small data-i18n="ct.loc">Location</small><span data-i18n="hero.m2">Verona, Italy</span></div></div>
+    </div>
+  </div>
+</section>
+</main>
+<button type="button" class="totop" id="totop" aria-label="Back to top" title="Back to top" data-i18n-label="top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+<footer><div class="wrap"><span>© 2026 Muhammad Talha Riaz</span><span data-i18n="ft.t">Designed and built with Three.js and GSAP.</span></div></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script>
+{
+const root = document.documentElement;
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const store = { get(k){ try { return localStorage.getItem(k) } catch(e){ return null } }, set(k,v){ try { localStorage.setItem(k,v) } catch(e){} } };
+const mqDark = matchMedia('(prefers-color-scheme: dark)');
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+let paused = false;
+
+/* ---------- boot screen ---------- */
+const boot = $('.boot');
+let bootDone = !root.classList.contains('boot');
+const endBoot = () => { if (bootDone) return; bootDone = true; root.classList.remove('boot'); try { sessionStorage.setItem('mtr-boot','1') } catch(e){} intro(); };
+if (!bootDone) { boot.addEventListener('click', endBoot); addEventListener('keydown', endBoot, { once: true }); setTimeout(endBoot, 2500); }
+
+/* ---------- i18n ---------- */
+const IT = {
+ 'nav.about':'Profilo','nav.thesis':'Tesi','nav.journey':'Percorso','nav.projects':'Progetti','nav.skills':'Competenze','nav.contact':'Contatti',
+ '@lang':'Lingua','@theme':'Cambia tema chiaro o scuro','@core':'Nucleo AI 3D animato: una sfera a rete neurale luminosa con un anello scanner e satelliti in orbita',
+ 'hero.status':'Sistema online · disponibile per opportunità in AI e ricerca',
+ 'hero.rolesSr':'Ingegnere AI, computer vision, imaging medico, deep learning, software engineer',
+ 'hero.lead':'Sviluppo sistemi di deep learning che vedono — dalle TC del pancreas ai gesti della mano in tempo reale — e il software che li mette nelle mani degli esperti.',
+ 'hero.cta1':'Vedi i progetti','hero.cta2':'Contattami','cv.btn':'Scarica CV','cv.small':'Curriculum · PDF','cv.long':'Scarica il mio CV in italiano',
+ 'hero.m1':'Laurea Magistrale in Artificial Intelligence · Università di Verona','hero.m2':'Verona, Italia',
+ 'pause.off':'Ferma animazioni','pause.on':'Riprendi animazioni',
+ 'about.h':"Un ingegnere che costruisce AI per la medicina.",
+ 'about.p1':"Sono uno studente della <strong>Laurea Magistrale in Artificial Intelligence all'Università di Verona</strong> e software engineer. Per la tesi sto sviluppando una pipeline di deep learning per l'<strong>analisi di immagini TC del pancreas</strong>, che combina modelli pre-addestrati, una stima dell'affidabilità per ogni caso e la revisione da parte di un radiologo.",
+ 'about.p2':"Le mie competenze comprendono machine learning, deep learning, computer vision ed elaborazione del linguaggio naturale, con esperienza pratica in Python, PyTorch, TensorFlow e calcolo su cluster HPC. In precedenza sono stato tirocinante MERN stack developer e ho guidato l'organizzazione di eventi tecnici e hackathon. Il mio obiettivo: usare l'intelligenza artificiale e l'ingegneria del software per problemi complessi, in particolare in ambito medico.",
+ 'st.1':'pazienti: studi TC preparati per la pipeline di tesi','st.2':'modelli di segmentazione pre-addestrati combinati in un unico sistema','st.3':'Dice sul tumore con strati TC sottili (≤ 3 mm)','st.4':'della tesi completata',
+ 'th.h':'Analisi delle TC del pancreas — con il radiologo nel ciclo.',
+ 'th.p':"Segmentazione automatica di pancreas e tumore su TC con mezzo di contrasto, come primo passo per la <strong>predizione non invasiva del grado dei tumori neuroendocrini pancreatici (pNET)</strong>. Relatore: Prof. Bogdan Maris.",
+ 'th.s1t':'Dati','th.s1d':'DICOM/NIfTI di 38 pazienti (dataset pubblico TCIA CTpred-Sunitinib-panNET): audit, selezione delle serie, conversione.',
+ 'th.s2t':'Segmentazione','th.s2d':'Modelli pre-addestrati MONAI DiNTS, nnU-Net e TotalSegmentator, combinati.',
+ 'th.s3t':'Raffinamento e confidenza','th.s3d':"Post-processing guidato dall'anatomia e un livello di confidenza per paziente basato sull'accordo tra i modelli.",
+ 'th.s4t':'Revisione esperta','th.s4d':'Uno strumento in 3D Slicer con cui il radiologo conferma o corregge le maschere, più il confronto automatico modello-esperto.',
+ 'th.s5t':'Predizione del grado','th.s5d':"Verso la predizione non invasiva di G1 vs G2/G3, legata all'indice Ki-67.",
+ 'th.fh':'Lo spessore di strato conta.','th.fp':"Studio di robustezza: oltre 3 mm di spessore di strato la segmentazione del tumore peggiora nettamente. La pipeline stima anche la fase di contrasto direttamente dall'immagine.",
+ 'th.b1':'Strati ≤ 3 mm','th.b2':'Strati &gt; 3 mm','th.hpc':'Cluster HPC con GPU · SLURM',
+ 'pr.code':'Vedi il codice',
+ 'jr.h':"Dall'ingegneria del software alla ricerca in AI.",
+ 'jr.1w':'Ott 2023 – oggi','jr.1p':'Verona, Italia','jr.1t':'Laurea Magistrale in Artificial Intelligence','jr.1o':'Università degli Studi di Verona · Livello EQF 7',
+ 'jr.1d':"Studio e sperimentazione di modelli di AI, analisi di dataset di grandi dimensioni e implementazione in Python con PyTorch e TensorFlow. Tesi (completata per circa il 70%): segmentazione automatica di pancreas e tumore su TC per la predizione non invasiva del grado dei pNET.",
+ 'jr.2w':'Feb 2023 – Mar 2023','jr.2p':'Lahore, Pakistan','jr.2t':'Associate Software Engineer (tirocinio)',
+ 'jr.2d':'Sviluppatore MERN stack: sviluppo e manutenzione di applicazioni web, realizzazione di API RESTful e creazione di interfacce utente dinamiche con React.',
+ 'jr.3w':'Ott 2018 – Ago 2022','jr.3p':'Faisalabad, Pakistan','jr.3t':'Laurea Triennale in Information Technology','jr.3o':'Government College University Faisalabad · voto finale 3,39/4,00 · Livello EQF 6',
+ 'jr.3d':"<li>Progetto finale: app Android per il tracciamento della posizione in tempo reale, con GPS e avvisi per zone delimitate, pensata per la sicurezza di bambini e donne (Java, Firebase).</li><li>Segretario all'informazione della IT Society: coordinamento di gare di programmazione e hackathon.</li><li>Organizzazione di eventi tecnici e non tecnici, workshop e seminari.</li>",
+ 'jr.3c':'<li>Strutture dati</li><li>OOP</li><li>Basi di dati</li><li>Tecnologie web</li><li>Reti di calcolatori</li><li>Sicurezza informatica</li><li>Routing e switching</li><li>Sviluppo di app mobili</li>',
+ 'pr.h':'Sistemi che ho costruito.',
+ 'pr.1k':'Progetto di tesi · in corso','pr.1t':'Pipeline TC per i tumori neuroendocrini pancreatici (pNET)',
+ 'pr.1d':"Pipeline end-to-end che segmenta il pancreas e individua i candidati tumorali su TC con mezzo di contrasto. Combina tre modelli pre-addestrati con post-processing guidato dall'anatomia, assegna a ogni paziente un livello di confidenza basato sull'accordo tra i modelli e gira su un cluster HPC con GPU, con uno strumento di revisione in 3D Slicer per il radiologo.",
+ 'pr.2k':'Deep learning · computer vision','pr.2t':'Interprete della lingua dei segni con CNN',
+ 'pr.2d':'Riconoscimento dei gesti della mano in tempo reale: acquisisce i frame dalla webcam, estrae il gesto e lo classifica con una rete neurale convoluzionale pre-addestrata, mostrando sul video il segno riconosciuto e la relativa confidenza.',
+ 'pr.rt':'Video in tempo reale',
+ 'pr.3k':'Machine learning · NLP','pr.3t':'Sentiment analysis con Support Vector Machines',
+ 'pr.3d':"Uno script Python che classifica come positiva o negativa l'opinione espressa nelle recensioni di film, usando Support Vector Machines addestrate su un dataset di recensioni.",
+ 'pr.4k':'Progetto finale triennale · mobile','pr.4t':'Tracker di sicurezza in tempo reale per Android',
+ 'pr.4d':"App Android per il tracciamento della posizione in tempo reale, con integrazione GPS e un sistema di avvisi per zone delimitate, pensata per la sicurezza di bambini e donne. Sviluppata in Java con Firebase per l'elaborazione dei dati e gli avvisi in tempo reale.",
+ 'pr.geo':'Geofencing',
+ 'sk.h':'Competenze, installate e operative.',
+ 'sk.g1':'Machine e deep learning','sk.jax':'JAX/Flax (base)','sk.g2':'Imaging medico','sk.g3':'Computer vision e NLP',
+ 'sk.g3l':'<li>Segmentazione</li><li>Classificazione di immagini</li><li>Riconoscimento dei gesti</li><li>Sentiment analysis</li>',
+ 'sk.g4':'Dati e HPC','sk.g5':'Sviluppo web','sk.g6':'Strumenti','sk.soft':'Competenze trasversali',
+ 'sk.softl':'<li>Lavoro di squadra</li><li>Ascolto e comunicazione</li><li>Pensiero analitico e strategico</li><li>Gestione del tempo</li><li>Organizzazione di eventi</li>',
+ 'sk.lang':'Lingue','sk.en':'Inglese','sk.it':'Italiano','sk.cefr':'Livelli QCER per ascolto, lettura, produzione orale e scrittura.',
+ 'ct.h':'Parliamo di AI, ricerca o del tuo prossimo progetto.','ct.p':"Sono disponibile per ruoli di AI engineering e opportunità di ricerca. L'email è il modo più rapido per contattarmi.",
+ 'ct.copy':'Copia','@menu':'Apri menu','@top':'Torna su','menu.close':'Chiudi menu','ct.copied':'Copiata','ct.loc':'Posizione','ft.t':'Progettato e sviluppato con Three.js e GSAP.'
+};
+const EN = { 'pause.on':'Resume motion', 'ct.copied':'Copied', 'menu.close':'Close menu' };
+$$('[data-i18n]').forEach(el => { if (!(el.dataset.i18n in EN)) EN[el.dataset.i18n] = el.innerHTML; });
+$$('[data-i18n-label]').forEach(el => { EN['@' + el.dataset.i18nLabel] = el.getAttribute('aria-label'); });
+const ROLES = { en:['AI engineer','Computer vision','Medical imaging','Deep learning','Software engineer'], it:['Ingegnere AI','Computer vision','Imaging medico','Deep learning','Software engineer'] };
+const TITLE = { en:'Muhammad Talha Riaz — AI engineer', it:'Muhammad Talha Riaz — Ingegnere AI' };
+let lang = root.lang === 'it' ? 'it' : 'en';
+const t = k => (lang === 'it' ? IT : EN)[k] ?? EN[k];
+
+function applyLang(l){
+  lang = l; root.lang = l;
+  $$('[data-i18n]').forEach(el => { const k = el.dataset.i18n; if (k === 'pause.off') { el.textContent = t(paused ? 'pause.on' : 'pause.off'); return; } const v = t(k); if (v != null) el.innerHTML = v; });
+  $$('[data-i18n-label]').forEach(el => { const v = t('@' + el.dataset.i18nLabel); if (v) { el.setAttribute('aria-label', v); if (el.title) el.title = v; } });
+  $$('.lang button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lang === l)));
+  document.title = TITLE[l];
+  store.set('mtr-lang', l);
+  const L = l.toUpperCase();
+  $$('a.cv').forEach(a => { a.href = 'CV_Talha_Riaz_' + L + '.pdf'; a.setAttribute('download', 'CV_Muhammad_Talha_Riaz_' + L + '.pdf'); a.querySelector('.cvl').textContent = L; });
+  startTyper();
+}
+$$('.lang button').forEach(b => b.addEventListener('click', () => applyLang(b.dataset.lang)));
+
+/* ---------- theme ---------- */
+const themeBtn = $('#theme');
+const resolved = () => root.dataset.theme === 'light' || root.dataset.theme === 'dark' ? root.dataset.theme : (mqDark.matches ? 'dark' : 'light');
+let core = null;
+function syncTheme(){ const m = resolved(); themeBtn.dataset.mode = m; if (core) core.recolor(m); }
+themeBtn.addEventListener('click', () => { const n = resolved() === 'dark' ? 'light' : 'dark'; root.dataset.theme = n; store.set('mtr-theme', n); syncTheme(); });
+mqDark.addEventListener('change', syncTheme);
+const themeObs = new MutationObserver(syncTheme); themeObs.observe(root, { attributes: true, attributeFilter: ['data-theme'] });
+
+/* ---------- typer + name decode ---------- */
+let typerId = 0;
+function startTyper(){
+  clearTimeout(typerId);
+  const el = $('#role'), list = ROLES[lang];
+  if (reduce) { el.textContent = list.join(' · '); return; }
+  let i = 0, j = 0, del = false;
+  const step = () => {
+    if (paused) { typerId = setTimeout(step, 300); return; }
+    const w = list[i]; j += del ? -1 : 1; el.textContent = w.slice(0, j);
+    let d = del ? 38 : 80;
+    if (!del && j >= w.length) { del = true; d = 1700; } else if (del && j <= 0) { del = false; i = (i + 1) % list.length; d = 320; }
+    typerId = setTimeout(step, d);
+  };
+  step();
+}
+function decode(el){
+  const fin = el.textContent, chars = '01<>/#{}[]=+*ABCDEFXYZ';
+  let f = 0;
+  const id = setInterval(() => {
+    f++;
+    el.textContent = fin.split('').map((c, i) => c === ' ' || i < f / 1.5 ? c : chars[Math.random() * chars.length | 0]).join('');
+    if (f / 1.5 >= fin.length) { clearInterval(id); el.textContent = fin; }
+  }, 30);
+}
+function intro(){ if (!reduce) $$('#name span').forEach((s, k) => setTimeout(() => decode(s), k * 180)); }
+
+/* ---------- 3D AI core ---------- */
+function makeCore(box){
+  const T = window.THREE; if (!T) return null;
+  let renderer;
+  try { renderer = new T.WebGLRenderer({ antialias: true, alpha: true }); } catch(e) { return null; }
+  if (!renderer.getContext()) return null;
+  const small = innerWidth < 700;
+  renderer.setPixelRatio(Math.min(devicePixelRatio || 1, small ? 1.5 : 2));
+  box.appendChild(renderer.domElement); box.classList.add('gl');
+  const scene = new T.Scene(), cam = new T.PerspectiveCamera(46, 1, .1, 100); cam.position.set(0, 0, 8.4);
+  const g = new T.Group(); scene.add(g);
+  const hemi = new T.HemisphereLight(0xffffff, 0x203040, .8); scene.add(hemi);
+  const dl = new T.DirectionalLight(0xffffff, 1.1); dl.position.set(3, 4, 5); scene.add(dl);
+  const pl = new T.PointLight(0x3ee6ff, 2.2, 12); scene.add(pl);
+
+  const coreMat = new T.MeshStandardMaterial({ color: 0x0e2a35, metalness: .75, roughness: .25, flatShading: true, emissive: 0x3ee6ff, emissiveIntensity: .15 });
+  const inner = new T.Mesh(new T.IcosahedronGeometry(1.05, 1), coreMat); g.add(inner);
+  const shellMat = new T.LineBasicMaterial({ color: 0x3ee6ff, transparent: true, opacity: .9 });
+  const shell = new T.LineSegments(new T.EdgesGeometry(new T.IcosahedronGeometry(1.6, 1)), shellMat); g.add(shell);
+
+  const N = small ? 120 : 210, R = 2.45, pts = [];
+  for (let i = 0; i < N; i++) { const y = 1 - (i / (N - 1)) * 2, r = Math.sqrt(1 - y * y), th = Math.PI * (3 - Math.sqrt(5)) * i; pts.push(new T.Vector3(Math.cos(th) * r * R, y * R, Math.sin(th) * r * R)); }
+  const net = new T.Group(); g.add(net);
+  const ptMat = new T.PointsMaterial({ color: 0xff8a4c, size: small ? .085 : .07, transparent: true, opacity: .95 });
+  net.add(new T.Points(new T.BufferGeometry().setFromPoints(pts), ptMat));
+  const seg = []; const lim = R * .34;
+  for (let i = 0; i < N; i++) for (let j = i + 1; j < N; j++) if (pts[i].distanceTo(pts[j]) < lim) seg.push(pts[i], pts[j]);
+  const lineMat = new T.LineBasicMaterial({ color: 0x3ee6ff, transparent: true, opacity: .2 });
+  net.add(new T.LineSegments(new T.BufferGeometry().setFromPoints(seg), lineMat));
+
+  const ringMat = new T.MeshBasicMaterial({ color: 0x3ee6ff, transparent: true, opacity: .55 });
+  const satMat = new T.MeshBasicMaterial({ color: 0xff8a4c });
+  const rings = [[1.15, .35, 3.0], [-.55, 1.05, 3.25]].map(([a, b, rad]) => { const m = new T.Mesh(new T.TorusGeometry(rad, .01, 6, 180), ringMat); m.rotation.set(a, b, 0); const s = new T.Mesh(new T.SphereGeometry(.085, 14, 14), satMat); m.add(s); g.add(m); return { m, s, rad }; });
+
+  const scanMat = new T.MeshBasicMaterial({ color: 0xff8a4c, transparent: true, opacity: .75, side: T.DoubleSide });
+  const scan = new T.Mesh(new T.RingGeometry(.985, 1, 96), scanMat); scan.rotation.x = Math.PI / 2; g.add(scan);
+
+  const PAL = { dark: { a: 0x3ee6ff, b: 0xff8a4c, c: 0x0e2a35, lo: .2, ei: .15 }, light: { a: 0x006a8e, b: 0xc24a0e, c: 0xcfe2ea, lo: .3, ei: .08 } };
+  let ei = .15;
+  function recolor(m){ const p = PAL[m]; shellMat.color.setHex(p.a); lineMat.color.setHex(p.a); lineMat.opacity = p.lo; ringMat.color.setHex(p.a); pl.color.setHex(p.a); coreMat.emissive.setHex(p.a); coreMat.color.setHex(p.c); ptMat.color.setHex(p.b); satMat.color.setHex(p.b); scanMat.color.setHex(p.b); ei = p.ei; draw(lastT); }
+
+  function size(){ const w = box.clientWidth, h = box.clientHeight; if (!w || !h) return; renderer.setSize(w, h, false); cam.aspect = w / h; cam.updateProjectionMatrix(); draw(lastT); }
+  const ro = new ResizeObserver(size); ro.observe(box);
+
+  let mx = 0, my = 0, rx = 0, ry = 0, lastT = 0;
+  addEventListener('pointermove', e => { mx = e.clientX / innerWidth - .5; my = e.clientY / innerHeight - .5; }, { passive: true });
+
+  function draw(tm){
+    const t = tm / 1000;
+    rx += (my * .5 - rx) * .05; ry += (mx * .8 - ry) * .05;
+    g.rotation.set(rx, t * .18 + ry, 0);
+    inner.rotation.set(t * .35, t * .25, 0); shell.rotation.set(-t * .12, -t * .22, 0); net.rotation.y = t * .06;
+    rings.forEach((r, k) => { const a = t * (.9 + k * .35) + k * 2; r.s.position.set(Math.cos(a) * r.rad, Math.sin(a) * r.rad, 0); });
+    const y = Math.sin(t * .7) * R * .92, s = Math.sqrt(Math.max(R * R - y * y, .01)) + .06;
+    scan.position.y = y; scan.scale.set(s, s, 1);
+    coreMat.emissiveIntensity = ei + ei * .7 * Math.sin(t * 1.6);
+    renderer.render(scene, cam);
+  }
+
+  let raf = 0, onScreen = true, t0 = performance.now(), acc = 0;
+  const running = () => onScreen && !paused && !document.hidden && !reduce;
+  function loop(now){ raf = 0; lastT = now - t0; draw(lastT); if (running()) raf = requestAnimationFrame(loop); }
+  function update(){ if (running() && !raf) { t0 = performance.now() - lastT; raf = requestAnimationFrame(loop); } }
+  const vis = new IntersectionObserver(es => { onScreen = es[0].isIntersecting; update(); }); vis.observe(box);
+  document.addEventListener('visibilitychange', update);
+  lastT = 4200; size(); update();
+  return { recolor, update };
+}
+core = makeCore($('#core'));
+syncTheme();
+
+/* ---------- pause motion ---------- */
+const pauseBtn = $('#pause');
+pauseBtn.addEventListener('click', () => {
+  paused = !paused; root.classList.toggle('paused', paused);
+  pauseBtn.textContent = t(paused ? 'pause.on' : 'pause.off');
+  pauseBtn.setAttribute('aria-pressed', String(paused));
+  if (core) core.update();
+});
+
+/* ---------- copy email ---------- */
+const copyBtn = $('#copy');
+copyBtn.addEventListener('click', async () => {
+  try { await navigator.clipboard.writeText('talhariaz.dogar@gmail.com'); copyBtn.textContent = t('ct.copied'); setTimeout(() => copyBtn.textContent = t('ct.copy'), 1800); } catch(e) { copyBtn.textContent = '✕'; setTimeout(() => copyBtn.textContent = t('ct.copy'), 1500); }
+});
+
+/* ---------- mobile menu + back to top ---------- */
+const top = $('.top'), menuBtn = $('#menu');
+const setMenu = open => { top.classList.toggle('open', open); menuBtn.setAttribute('aria-expanded', String(open)); menuBtn.setAttribute('aria-label', open ? t('menu.close') : t('@menu')); };
+menuBtn.addEventListener('click', () => setMenu(!top.classList.contains('open')));
+$$('.links a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+addEventListener('keydown', e => { if (e.key === 'Escape' && top.classList.contains('open')) { setMenu(false); menuBtn.focus(); } });
+document.addEventListener('click', e => { if (top.classList.contains('open') && !top.contains(e.target)) setMenu(false); });
+const totop = $('#totop');
+totop.addEventListener('click', () => scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' }));
+const topObs = new IntersectionObserver(es => totop.classList.toggle('show', !es[0].isIntersecting), { rootMargin: '0px 0px -40% 0px' }); topObs.observe($('.hero'));
+
+/* ---------- active nav ---------- */
+const navLinks = $$('.links a');
+const secObs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) navLinks.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id)); }), { rootMargin: '-45% 0px -50% 0px' });
+$$('main section[id]').forEach(s => secObs.observe(s));
+
+/* ---------- card tilt ---------- */
+if (!reduce && matchMedia('(hover: hover)').matches) $$('.proj').forEach(c => {
+  c.addEventListener('pointermove', e => { if (paused) return; const r = c.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5; c.style.transform = `perspective(900px) rotateY(${x * 7}deg) rotateX(${-y * 7}deg) translateY(-4px)`; c.style.setProperty('--mx', (x + .5) * 100 + '%'); c.style.setProperty('--my', (y + .5) * 100 + '%'); });
+  c.addEventListener('pointerleave', () => { c.style.transform = ''; });
+});
+
+/* ---------- scroll animations ---------- */
+if (window.gsap && window.ScrollTrigger && !reduce) {
+  gsap.registerPlugin(ScrollTrigger);
+  $$('.rv').forEach(el => gsap.from(el, { y: 40, opacity: 0, duration: .7, ease: 'power2.out', clearProps: 'transform,opacity', scrollTrigger: { trigger: el, start: 'top 88%', once: true } }));
+  $$('.stg').forEach(el => gsap.from(el.children, { y: 34, opacity: 0, duration: .6, ease: 'power2.out', stagger: .08, clearProps: 'transform,opacity', scrollTrigger: { trigger: el, start: 'top 88%', once: true } }));
+  gsap.from('.st', { y: 30, opacity: 0, duration: .55, stagger: .1, ease: 'power2.out', clearProps: 'transform,opacity', scrollTrigger: { trigger: '.pipe', start: 'top 85%', once: true } });
+  gsap.fromTo('.tl-fill', { scaleY: 0 }, { scaleY: 1, ease: 'none', scrollTrigger: { trigger: '.tl', start: 'top 70%', end: 'bottom 70%', scrub: .4 } });
+  $$('.track i').forEach(b => gsap.from(b, { width: 0, duration: 1.3, ease: 'power3.out', scrollTrigger: { trigger: b, start: 'top 92%', once: true } }));
+  $$('.cefr').forEach(c => gsap.from(c.querySelectorAll('.f'), { scaleX: 0, transformOrigin: 'left', duration: .35, stagger: .09, ease: 'power2.out', scrollTrigger: { trigger: c, start: 'top 92%', once: true } }));
+  $$('[data-count]').forEach(el => {
+    const end = parseFloat(el.dataset.count), dec = +(el.dataset.dec || 0), o = { v: 0 };
+    ScrollTrigger.create({ trigger: el, start: 'top 92%', once: true, onEnter: () => gsap.to(o, { v: end, duration: 1.6, ease: 'power2.out', onUpdate: () => { el.textContent = o.v.toFixed(dec); } }) });
+  });
+  gsap.fromTo('.vis', { opacity: 1, scale: 1 }, { opacity: .3, scale: .9, ease: 'none', immediateRender: false, scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
+  addEventListener('load', () => ScrollTrigger.refresh());
+}
+
+if (lang === 'it') applyLang('it'); else { startTyper(); }
+if (bootDone) intro();
+}
+</script>
+</body>
+</html>
