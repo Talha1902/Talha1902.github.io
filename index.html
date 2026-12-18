@@ -378,6 +378,22 @@ html[lang=it] .boot .en,html:not([lang=it]) .boot .it{display:none}
         <a class="go" href="https://github.com/Talha1902/pnet-ct-pipeline" target="_blank" rel="noopener"><span data-i18n="pr.code">View code</span> ↗</a>
       </article>
       <article class="proj">
+        <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18h8M3 22h18M14 22a7 7 0 1 0 0-14h-1"/><path d="M9 14h2M9 12a2 2 0 0 1-2-2V6h6v4a2 2 0 0 1-2 2zM12 6V3a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v3"/></svg></div>
+        <div class="kind" data-i18n="pr.5k">Explainable AI · histopathology</div>
+        <h3 data-i18n="pr.5t">Visual Intelligence: CNN vs ScatNet with XAI</h3>
+        <p data-i18n="pr.5d">Binary classification of lung-cancer histopathology images (adenocarcinoma vs benign), comparing a CNN with a Scattering Network using k-fold cross-validation. I implemented the Occlusion attribution method from scratch and validated its maps against Captum.</p>
+        <ul class="chips"><li>PyTorch</li><li>ScatNet</li><li>Captum</li><li data-i18n="pr.kfold">k-fold CV</li><li>XAI</li></ul>
+        <a class="go" href="https://github.com/Talha1902/Visual-Intelligence-Project" target="_blank" rel="noopener"><span data-i18n="pr.code">View code</span> ↗</a>
+      </article>
+      <article class="proj">
+        <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8zM5 2l.6 1.4L7 4l-1.4.6L5 6l-.6-1.4L3 4l1.4-.6z"/></svg></div>
+        <div class="kind" data-i18n="pr.6k">Generative AI · diffusion models</div>
+        <h3 data-i18n="pr.6t">Synthetic defect generation with GLIGEN</h3>
+        <p data-i18n="pr.6d">Deep learning project built on the GLIGEN codebase (CVPR 2023): mask-guided Stable Diffusion inpainting that adds realistic surface defects to defect-free images, creating synthetic data for industrial inspection.</p>
+        <ul class="chips"><li>Stable Diffusion</li><li>GLIGEN</li><li>diffusers</li><li>PyTorch</li></ul>
+        <a class="go" href="https://github.com/Talha1902/GLIGEN_PROJECT_DL" target="_blank" rel="noopener"><span data-i18n="pr.code">View code</span> ↗</a>
+      </article>
+      <article class="proj">
         <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 11V6.5a1.5 1.5 0 0 1 3 0V10M10 9.5V5a1.5 1.5 0 0 1 3 0v5M13 9.5V6a1.5 1.5 0 0 1 3 0v5M16 10.5a1.5 1.5 0 0 1 3 0V15a6 6 0 0 1-6 6h-1a6 6 0 0 1-5-2.7L4.5 15a1.5 1.5 0 0 1 2.4-1.8L7 13.3"/></svg></div>
         <div class="kind" data-i18n="pr.2k">Deep learning · computer vision</div>
         <h3 data-i18n="pr.2t">Sign language interpreter with a CNN</h3>
@@ -564,6 +580,10 @@ const IT = {
  'pr.h':'Sistemi che ho costruito.',
  'pr.1k':'Progetto di tesi · in corso','pr.1t':'Pipeline TC per i tumori neuroendocrini pancreatici (pNET)',
  'pr.1d':"Pipeline end-to-end che segmenta il pancreas e individua i candidati tumorali su TC con mezzo di contrasto. Combina tre modelli pre-addestrati con post-processing guidato dall'anatomia, assegna a ogni paziente un livello di confidenza basato sull'accordo tra i modelli e gira su un cluster HPC con GPU, con uno strumento di revisione in 3D Slicer per il radiologo.",
+ 'pr.5k':'Explainable AI · istopatologia','pr.5t':'Visual Intelligence: CNN vs ScatNet con XAI',
+ 'pr.5d':"Classificazione binaria di immagini istopatologiche di cancro al polmone (adenocarcinoma vs benigno), confrontando una CNN con una Scattering Network tramite cross-validation k-fold. Ho implementato da zero il metodo di attribuzione Occlusion e ne ho validato le mappe con Captum.",'pr.kfold':'CV k-fold',
+ 'pr.6k':'AI generativa · modelli di diffusione','pr.6t':'Generazione di difetti sintetici con GLIGEN',
+ 'pr.6d':"Progetto di deep learning basato sul codice di GLIGEN (CVPR 2023): inpainting con Stable Diffusion guidato da maschere, che aggiunge difetti superficiali realistici a immagini senza difetti per creare dati sintetici per l'ispezione industriale.",
  'pr.2k':'Deep learning · computer vision','pr.2t':'Interprete della lingua dei segni con CNN',
  'pr.2d':'Riconoscimento dei gesti della mano in tempo reale: acquisisce i frame dalla webcam, estrae il gesto e lo classifica con una rete neurale convoluzionale pre-addestrata, mostrando sul video il segno riconosciuto e la relativa confidenza.',
  'pr.rt':'Video in tempo reale',
